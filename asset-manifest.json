@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Recipe-app/static/css/main.5c678a37.css",
+    "main.js": "/Recipe-app/static/js/main.1675fca9.js",
+    "static/js/453.ea9d00ca.chunk.js": "/Recipe-app/static/js/453.ea9d00ca.chunk.js",
+    "static/media/home1.jpg": "/Recipe-app/static/media/home1.ba19b279282c3739acd0.jpg",
+    "static/media/about1.jpg": "/Recipe-app/static/media/about1.883dfa06472d2fd30f23.jpg",
+    "index.html": "/Recipe-app/index.html",
+    "main.5c678a37.css.map": "/Recipe-app/static/css/main.5c678a37.css.map",
+    "main.1675fca9.js.map": "/Recipe-app/static/js/main.1675fca9.js.map",
+    "453.ea9d00ca.chunk.js.map": "/Recipe-app/static/js/453.ea9d00ca.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c678a37.css",
+    "static/js/main.1675fca9.js"
+  ]
+}
